@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tool Output</title>
+</head>
+<body>
+    <form action="/process" method="post">
+        Host: <input type="text" name="host"><br>
+        Fortune File: <input type="text" name="fortunefile"><br>
+        <input type="submit" value="Run">
+    </form>
+
+    {{if .Host}}
+    <h3>Ping Result</h3>
+    <pre>{{.Ping}}</pre>
+    {{end}}
+
+    {{if .Fortune}}
+    <h3>Fortune</h3>
+    <pre>{{.Fortune}}</pre>
+    {{end}}
+</body>
+</html>
